@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🏋️ Fitness Tracker Dashboard</h1>
+  </header>
+
+  <section class="bmi-section">
+    <h2>Calculate Your BMI</h2>
+    <div class="bmi-form">
+      <input type="number" id="weight" placeholder="Weight (kg)">
+      <input type="number" id="height" placeholder="Height (cm)">
+      <button onclick="calculateBMI()">Calculate</button>
+      <p id="bmi-result"></p>
+    </div>
+  </section>
+
+  <section class="activity-section">
+    <h2>Log Your Fitness Activity</h2>
+    <div class="activity-form">
+      <input type="date" id="date">
+      <input type="text" id="activity" placeholder="Activity Type (e.g. Running)">
+      <input type="number" id="duration" placeholder="Duration (mins)">
+      <input type="number" id="calories" placeholder="Calories Burned">
+      <button onclick="addActivity()">Add Activity</button>
+    </div>
+
+    <table id="activityTable">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Activity</th>
+          <th>Duration (mins)</th>
+          <th>Calories</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section class="chart-section">
+    <h2>Progress Chart</h2>
+    <canvas id="progressChart"></canvas>
+  </section>
+
+  <footer>
+    <p>© 2025 Fitness Tracker | Designed by You 💪</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
